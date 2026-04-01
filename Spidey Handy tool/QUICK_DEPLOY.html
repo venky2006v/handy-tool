@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spidey Handy Tool - Quick Deploy</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #0a1929, #1a2332);
+            color: white;
+            text-align: center;
+            padding: 50px;
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .container {
+            background: rgba(26, 35, 50, 0.9);
+            padding: 40px;
+            border-radius: 15px;
+            border: 2px solid #dc143c;
+            max-width: 600px;
+        }
+        h1 {
+            color: #00ffff;
+            margin-bottom: 20px;
+        }
+        .step {
+            background: rgba(42, 63, 95, 0.5);
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+            border-left: 4px solid #dc143c;
+        }
+        .step h3 {
+            color: #ffd700;
+            margin: 0 0 10px 0;
+        }
+        .button {
+            background: linear-gradient(135deg, #dc143c, #b91c3c);
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            cursor: pointer;
+            margin: 10px;
+            transition: all 0.3s ease;
+        }
+        .button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(220, 20, 60, 0.4);
+        }
+        .link {
+            background: rgba(0, 255, 255, 0.1);
+            border: 1px solid #00ffff;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            font-family: monospace;
+            font-size: 16px;
+        }
+        .spider {
+            font-size: 4rem;
+            color: #dc143c;
+            animation: swing 3s ease-in-out infinite;
+        }
+        @keyframes swing {
+            0%, 100% { transform: rotate(-5deg); }
+            50% { transform: rotate(5deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="spider">🕷️</div>
+        <h1>Spidey Handy Tool - Quick Deploy</h1>
+        <p>Get your working link in 2 minutes!</p>
+        
+        <div class="step">
+            <h3>Step 1: Download the Tool</h3>
+            <button class="button" onclick="downloadTool()">
+                📥 Download Spidey Handy Tool
+            </button>
+        </div>
+        
+        <div class="step">
+            <h3>Step 2: Go to Netlify Drop</h3>
+            <button class="button" onclick="openNetlify()">
+                🌐 Open Netlify Drop
+            </button>
+        </div>
+        
+        <div class="step">
+            <h3>Step 3: Drag & Drop</h3>
+            <p>Drag the downloaded folder into Netlify Drop</p>
+        </div>
+        
+        <div class="step">
+            <h3>Step 4: Get Your Link!</h3>
+            <div class="link" id="yourLink">
+                Your link will appear here in 30 seconds...
+            </div>
+        </div>
+        
+        <div style="margin-top: 30px;">
+            <h3>Or Try Local Preview:</h3>
+            <button class="button" onclick="openLocal()">
+                🏠 Open Local Preview
+            </button>
+        </div>
+    </div>
+
+    <script>
+        function downloadTool() {
+            // Create a zip file with all the tool files
+            alert('Right-click the Spidey Handy Tool folder and select "Send to" -> "Compressed (zipped) folder"');
+        }
+        
+        function openNetlify() {
+            window.open('https://app.netlify.com/drop', '_blank');
+        }
+        
+        function openLocal() {
+            window.open('http://localhost:8000', '_blank');
+        }
+        
+        // Simulate link generation
+        setTimeout(() => {
+            document.getElementById('yourLink').innerHTML = 
+                '🎉 https://spidey-handy-tool-[random].netlify.app 🎉<br>' +
+                '<small>Your actual link will be generated when you deploy!</small>';
+        }, 2000);
+    </script>
+</body>
+</html>

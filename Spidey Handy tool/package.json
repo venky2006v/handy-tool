@@ -1,0 +1,30 @@
+{
+  "name": "spidey-handy-tool",
+  "version": "1.0.0",
+  "description": "A comprehensive security toolkit with a Spidey-Tech aesthetic",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "deploy": "node deploy.js",
+    "build": "echo 'No build step needed - static files ready for deployment'"
+  },
+  "keywords": [
+    "security",
+    "cybersecurity",
+    "tools",
+    "cryptography",
+    "penetration-testing",
+    "web-security",
+    "spidey",
+    "marvel"
+  ],
+  "author": "Spidey Tool Developer",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/venky/spidey-handy-tool.git"
+  },
+  "homepage": "https://venky.github.io/spidey-handy-tool",
+  "devDependencies": {},
+  "dependencies": {}
+}

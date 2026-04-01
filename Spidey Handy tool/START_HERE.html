@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spidey Handy Tool - Start Here</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #0a1929;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(26, 35, 50, 0.9);
+            padding: 30px;
+            border-radius: 15px;
+            border: 2px solid #dc143c;
+        }
+        .big-button {
+            background: linear-gradient(135deg, #dc143c, #b91c3c);
+            color: white;
+            padding: 20px 40px;
+            border: none;
+            border-radius: 10px;
+            font-size: 24px;
+            cursor: pointer;
+            margin: 20px;
+            transition: all 0.3s ease;
+        }
+        .big-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(220, 20, 60, 0.5);
+        }
+        .spider {
+            font-size: 5rem;
+            color: #dc143c;
+            animation: swing 3s ease-in-out infinite;
+        }
+        @keyframes swing {
+            0%, 100% { transform: rotate(-5deg); }
+            50% { transform: rotate(5deg); }
+        }
+        .instructions {
+            background: rgba(42, 63, 95, 0.5);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            text-align: left;
+        }
+        .link-box {
+            background: rgba(0, 255, 255, 0.1);
+            border: 2px solid #00ffff;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            font-family: monospace;
+            font-size: 18px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="spider">🕷️</div>
+        <h1 style="color: #00ffff; font-size: 3rem;">Spidey Handy Tool</h1>
+        <p style="font-size: 1.5rem;">Your High-Tech Security Toolkit</p>
+        
+        <div class="link-box">
+            WORKING LINK: http://localhost:8000
+        </div>
+        
+        <button class="big-button" onclick="openSpideyTool()">
+            🚀 OPEN SPIDEY HANDY TOOL
+        </button>
+        
+        <div class="instructions">
+            <h3 style="color: #ffd700;">📋 Instructions:</h3>
+            <ol>
+                <li><strong>Click the big button above</strong> - This opens the tool</li>
+                <li><strong>Or copy this link:</strong> http://localhost:8000</li>
+                <li><strong>Paste in your browser</strong> - Chrome, Firefox, Edge, etc.</li>
+            </ol>
+            
+            <h3 style="color: #ffd700; margin-top: 20px;">🛠️ All 13 Tools Working:</h3>
+            <ul>
+                <li>🔐 Hash Slinger, Web-Code Converter, Cipher-Web Encryptor</li>
+                <li>🔍 Tracker Extractor, Villain-Feed, Trap-Scanner</li>
+                <li>🛡️ Boundary Check, Path-Tracer</li>
+                <li>💻 Payload Weaver, Packet Validator</li>
+                <li>🤖 Protocol Builder, Integrity Shield</li>
+                <li>📚 Daily Bugle Tips, Suit AI Voice</li>
+            </ul>
+        </div>
+        
+        <div style="margin-top: 30px;">
+            <h3 style="color: #00ffff;">🌐 Want a Public Link?</h3>
+            <p>Go to: <a href="https://app.netlify.com/drop" target="_blank" style="color: #00ffff;">https://app.netlify.com/drop</a></p>
+            <p>Drag the "Spidey Handy tool" folder there to get a public HTTPS link!</p>
+        </div>
+    </div>
+
+    <script>
+        function openSpideyTool() {
+            // Try to open in the same window first
+            window.location.href = 'http://localhost:8000';
+        }
+        
+        // Auto-open after 3 seconds
+        setTimeout(() => {
+            window.location.href = 'http://localhost:8000';
+        }, 3000);
+        
+        // Show countdown
+        let countdown = 3;
+        const interval = setInterval(() => {
+            countdown--;
+            if (countdown <= 0) {
+                clearInterval(interval);
+                document.body.innerHTML = '<div style="text-align: center; padding: 50px;"><h1 style="color: #00ffff;">🕷️ Opening Spidey Handy Tool...</h1><p>If not opening, click: <a href="http://localhost:8000" style="color: #00ffff;">http://localhost:8000</a></p></div>';
+            }
+        }, 1000);
+    </script>
+</body>
+</html>
